@@ -4,7 +4,8 @@
 document.querySelectorAll(".claim .share-claim").forEach(button=>{
   button.addEventListener("click",async()=>{
     const card=button.closest(".claim");
-    const url=new URL("claim-previews/"+card.id+".html",window.location.href).toString();
+    const path=card.dataset.claimNumber?"claim/"+card.dataset.claimNumber+"/":"claim-previews/"+card.id+".html";
+    const url=new URL(path,"https://ukimmigration.info/").toString();
     const label=card.querySelector("h3")?.textContent?.trim()||"UK migration evidence";
     if(navigator.share){
       try{await navigator.share({title:"UK Migration in Context",text:label,url});return;}
