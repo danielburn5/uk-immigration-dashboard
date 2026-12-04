@@ -127,6 +127,20 @@ The canonical production origin is:
 - Preserve compatibility with previously shared links.
 - Check social previews when modifying claim titles, summaries or imagery.
 
+## Social sharing previews
+
+Social sharing is a core feature of the website, not an optional enhancement.
+
+- Preserve website-level and individual claim-level sharing previews.
+- Ensure shared links generate meaningful previews in WhatsApp, iMessage and other messaging and social media platforms.
+- Preserve Open Graph and Twitter Card metadata.
+- Maintain claim-specific preview images, titles, verdicts and descriptions.
+- Ensure metadata is available in static HTML, without requiring JavaScript execution, so that social media crawlers can access it.
+- Preserve preview metadata when modifying redirects or short claim URLs.
+- When adding a new claim, create its corresponding sharing preview.
+- Update preview content whenever the associated claim assessment changes.
+- Verify sharing previews following relevant changes.
+
 ## External integrations
 
 The website currently uses:
