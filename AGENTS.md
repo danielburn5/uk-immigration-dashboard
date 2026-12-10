@@ -114,6 +114,13 @@ Each claim has a permanent numerical identifier and a descriptive HTML identifie
 
 Short claim URLs are implemented using static directory index pages, not a URL-shortening service or backend router.
 
+### Generate claim pages and the sitemap
+
+- Edit assessments in `claims.html`. Link each claim heading to its numbered URL, include a direct source link, and add its PNG in `assets/claim-previews/` using the descriptive identifier as the filename.
+- Add `data-published` and `data-modified` dates to a claim card only when those editorial dates can be verified. Use `YYYY-MM-DD` and update `data-modified` for substantive changes to that assessment.
+- Run `python3 scripts/generate_claim_pages.py` and commit its output alongside the source changes. The script creates the standalone pages, legacy share aliases, `sitemap.xml` and `robots.txt`. It includes self-canonical content pages in the sitemap and uses verified claim modification dates when available.
+- Before opening a pull request, run `python3 scripts/generate_claim_pages.py --check` to verify that the published HTML and sitemap match the source. Preserve existing claim identifiers and keep redirect aliases out of the sitemap.
+
 ## Domain and social sharing
 
 The canonical production origin is:
