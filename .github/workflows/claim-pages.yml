@@ -1,0 +1,19 @@
+name: Claim page CI
+
+on: pull_request
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: Verify generated claim pages
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out the pull request
+        uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Check generated claim pages, sitemap and robots.txt
+        run: python3 scripts/generate_claim_pages.py --check
