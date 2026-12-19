@@ -120,6 +120,7 @@ details.data{margin-top:16px;border-top:1px solid var(--line);padding-top:11px}d
 .claim-detail summary:hover,.chart-method summary:hover,.related-claims summary:hover{text-decoration:underline}
 .claim-detail-body{margin-top:10px;color:var(--muted);font-size:13px;line-height:1.58}
 .claim-detail-body strong{color:var(--ink)}
+.verdict.misleading{color:#7b5a24;background:#fff0d1}
 .claims-intro{color:var(--muted);max-width:740px;margin:0 0 22px}
 .claim-evidence{margin-top:8px}
 .claim-evidence .evidence-context{display:none}
